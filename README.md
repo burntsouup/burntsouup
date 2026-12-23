@@ -2,7 +2,7 @@
 
 Senior Technical Trainer at Microsoft. 5,000+ professionals taught; first trainer globally to deliver four AI courses. Projects are my own.
 
-I teach enterprises to build with AI, and in my own time I build and ship small products. I enjoy slightly over-cooked soup and beautifully baked code.
+I teach enterprises to build with AI, and in my own time I build and ship small products. 
 
 ## Products
 
