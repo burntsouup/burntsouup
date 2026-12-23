@@ -2,8 +2,6 @@
 
 Senior Technical Trainer at Microsoft. 5,000+ professionals taught; first trainer globally to deliver four AI courses. Projects are my own.
 
-I teach enterprises to build with AI, and in my own time I build and ship small products. 
-
 ## Products
 
 - **[Strawberry Invites](https://strawberryinvites.com/)** *(private repo)*: Event invitations with account-free RSVPs, guest management and reminders; 1,000+ unique guests invited. Next.js, React, Azure Static Web Apps and Stripe, with ~1,649 automated tests and 7 CI/CD workflows.
