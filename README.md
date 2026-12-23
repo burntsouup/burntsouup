@@ -2,6 +2,10 @@
 
 Senior Technical Trainer at Microsoft. 5,000+ professionals taught; first trainer globally to deliver four AI courses. Projects are my own.
 
+## AI teaching
+
+- **[llm-demo](https://github.com/burntsouup/llm-demo)**: A token probability explorer I use in my AI courses. It shows each token the model picked, how likely it was and what else it considered. Node, Express and the OpenAI API.
+
 ## Products
 
 - **[Strawberry Invites](https://strawberryinvites.com/)** *(private repo)*: Event invitations with account-free RSVPs, guest management and reminders; 1,000+ unique guests invited. Next.js, React, Azure Static Web Apps and Stripe, with ~1,649 automated tests and 7 CI/CD workflows.
